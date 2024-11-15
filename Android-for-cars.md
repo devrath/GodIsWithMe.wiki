@@ -2,7 +2,7 @@
 
 ## `Introduction`
 There are two ways you can bring your app to vehicles
-* Android Auto
+* [Android Auto](https://github.com/devrath/GodIsWithMe/wiki/Android-for-cars#what-is-android-auto)
 * Android Automotive OS
 
 We should use one architecture that supports both cases.
